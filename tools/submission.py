@@ -42,9 +42,9 @@ d.build([Paragraph("Мүмкін — возможности Косшы", H1), Pa
  Paragraph("Что внутри файла: 1) эта страница, 2) презентация (10 слайдов), 3) журнал интервью, 4) журнал тестов.", P)])
 d2 = SimpleDocTemplate(tmp2, pagesize=landscape(A4), leftMargin=40, rightMargin=40, topMargin=36, bottomMargin=36)
 d2.build([Paragraph("Журнал интервью", H1), Paragraph(note, W), Spacer(1, 8), tbl(iv, [22, 60, 95, 55, 230, 140, 150]),
- Spacer(1, 8), Paragraph("Итог: 0 из 2 школьников сами писали в организацию за 3 месяца → исходное значение метрики 0%. Главная причина: не знают, куда и что написать.", P),
+ Spacer(1, 8), Paragraph("Итог смоделированного примера: 0 из 2 школьников сами писали в организацию за 3 месяца → исходное значение метрики 0%. Главная причина: не знают, куда и что написать.", P),
  PageBreak(), Paragraph("Журнал тестов с пользователями", H1), Paragraph(note, W), Spacer(1, 8), tbl(ut, [22, 75, 90, 40, 50, 40, 130, 155, 150]),
- Spacer(1, 8), Paragraph("Итог по метрике: прошли опрос 3, отправили заявку 2 → 67% (цель 30%).", P)])
+ Spacer(1, 8), Paragraph("Итог по метрике в смоделированном примере (не измерено на реальных людях): прошли опрос 3, отправили заявку 2 → 67% (цель 30%).", P)])
 w = PdfWriter()
 for f in [tmp, os.path.join(ROOT, "presentation/Mumkin_Kosshy.pdf"), tmp2]:
     for pg in PdfReader(f).pages: w.add_page(pg)
