@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a7d68">
+<title>Мүмкін — возможности Косшы</title>
+<meta name="claude:search" content="Мобильное приложение для школьников города: короткий опрос об интересах подбирает кружки, наставников и места для пробы профессии и помогает отправить им сообщение в WhatsApp. Интерфейс на казахском и русском, зелёная шапка, карточки с баллом совпадения. Карта возможностей, профориентация.">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo">Мүмкін<small id="tagline">возможности рядом с домом</small></div>
+  <div class="lang"><button id="lkz">ҚАЗ</button><button id="lru">РУС</button></div>
+</header>
+<main>
+  <section class="screen on" id="home"></section>
+  <section class="screen" id="quiz"></section>
+  <section class="screen" id="res"></section>
+  <section class="screen" id="req"></section>
+  <section class="screen" id="plan"></section>
+  <section class="screen" id="my"></section>
+  <section class="screen" id="stats"></section>
+</main>
+<footer>
+  <button data-go="home" data-k="home">Главная</button>
+  <button data-go="res" data-k="res">Варианты</button>
+  <button data-go="my" data-k="my">Заявки</button>
+  <button data-go="stats" data-k="stats">Метрика</button>
+</footer>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

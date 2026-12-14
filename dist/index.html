@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a7d68">
+<title>Мүмкін — возможности Косшы</title>
+<meta name="claude:search" content="Мобильное приложение для школьников города: короткий опрос об интересах подбирает кружки, наставников и места для пробы профессии и помогает отправить им сообщение в WhatsApp. Интерфейс на казахском и русском, зелёная шапка, карточки с баллом совпадения. Карта возможностей, профориентация.">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20xmlns%3Ac2pa%3D%22http%3A%2F%2Fc2pa.org%2Fmanifest%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230a7d68%22%2F%3E%3Cpath%20d%3D%22M14%2046V20l18%2016%2018-16v26%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cmetadata%3E%3Cc2pa%3Amanifest%3EAAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0M2QyNzIzNS0yMmMyLTQ5ZWQtODIwNi1mNmY2ZjNkODI5ZTcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJXeTn6VgDoE036zvxYKmicAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphMzA1MTdkMi1mMGU4LTQwNTItOTllNi01MDVkNDAzODM4MjJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNorGjLkguxAnKL5PSH6pt6NQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggfv61XtwYiqVdrMqN7QFxJrFhY%2BpQAvzmUtT%2Bz9MoEuSkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOKZeg9oX6vLToiefhKQtEAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOGjmYFr7LGhH1VjbUb%2F1R1%2Bf3gOOnZZro8uHVETZaJ6ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GQEuZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjQzZDI3MjM1LTIyYzItNDllZC04MjA2LWY2ZjZmM2Q4MjllNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjYxYjJmOGE4LTU2ZDgtNGFkZi05YTVhLWIyYmZlZTBhMGE0OHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCB%2B%2FrVe3BiKpV2syo3tAXEmsWFj6lAC%2FOZS1P7P0ygS5KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggOTCy73XH6Fvmpy%2F4N7ZYpTvH2fpcXV5jkrHZ8ADs3R%2BiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1TF9E3C1q22TtztqJ3v6QTU3zxWBfyU8OkNycIcoO%2BF0Y2xhaW1fZ2VuZXJhdG9yX2luZm%2BjZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g%2FoGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd%2F3cyjxFA3Qo5S46fX0%2FihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB%2FwQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB%2FwQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj%2BOPEz5o%2BnMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn%2FaArXyTwFAZfKrPzxF2vPoJNf1%2BUCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9%2B1rdDwSPLMOPOjKuiXjoU%2FpUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGrqfsUBiB%2F%2B2A7emBVjLz9Kf52AgR6Hkz5kTEexKygucANftY7kZsafm7SDQS8nAe1g2iMY1el6EbbKKK2opTg%3D%3C%2Fc2pa%3Amanifest%3E%3C%2Fmetadata%3E%3C%2Fsvg%3E">
+<style>:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--muted:#5d6678;--line:#e3e6ee;--brand:#0a7d68;--brand2:#e9f6f2;--warn:#a15c00;--warnbg:#fff4e0;--r:14px}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+header{position:sticky;top:0;z-index:5;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 14px}
+header .logo{font-weight:700;font-size:18px;letter-spacing:.3px}
+header .logo small{display:block;font-weight:400;font-size:12px;opacity:.85}
+.lang{display:flex;gap:4px}
+.lang button{background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff;border-radius:8px;padding:5px 9px;font-size:14px}
+.lang button.on{background:#fff;color:var(--brand);font-weight:700}
+main{max-width:560px;margin:0 auto;padding:14px 14px 90px}
+.screen{display:none}.screen.on{display:block}
+h1{font-size:24px;margin:8px 0 6px;line-height:1.2}
+h2{font-size:20px;margin:6px 0 10px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:6px 0}
+.muted{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;margin:10px 0}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:14px;font-size:17px;font-weight:600;background:var(--brand);color:#fff;text-align:center;text-decoration:none;margin:8px 0;cursor:pointer}
+.btn.sec{background:var(--brand2);color:var(--brand)}
+.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--line)}
+.btn:disabled{opacity:.45}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.opts{display:grid;gap:8px;margin:10px 0}
+.opt{border:2px solid var(--line);background:#fff;border-radius:12px;padding:12px;font-size:16px;text-align:left;cursor:pointer;color:var(--ink)}
+.opt.on{border-color:var(--brand);background:var(--brand2);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font-size:15px;cursor:pointer;color:var(--ink)}
+.chip.on{border-color:var(--brand);background:var(--brand2);font-weight:600}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:6px 0 12px}
+.bar>i{display:block;height:100%;background:var(--brand);width:0;transition:width .2s}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--brand2);color:var(--brand);margin:2px 4px 2px 0}
+.tag.warn{background:var(--warnbg);color:var(--warn)}
+.why{font-size:14px;color:var(--muted);margin:6px 0 0;padding-left:18px}
+.why li{margin:2px 0}
+.score{float:right;font-weight:700;color:var(--brand);font-size:15px}
+.path{display:flex;gap:6px;align-items:stretch;margin:8px 0}
+.path .st{flex:1;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;font-size:13px}
+.path .st b{display:block;font-size:12px;color:var(--brand);text-transform:uppercase;letter-spacing:.4px}
+textarea,input,select{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+textarea{min-height:150px}
+label{display:block;font-size:14px;color:var(--muted);margin:10px 0 4px}
+.req{border-left:4px solid var(--brand)}
+.status{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.status button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 9px;font-size:13px;color:var(--ink)}
+.status button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.funnel div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
+.big{font-size:30px;font-weight:800;color:var(--brand)}
+footer{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:6px 0 8px}
+footer button{background:none;border:0;font-size:13px;color:var(--muted);padding:6px 8px}
+footer button.on{color:var(--brand);font-weight:700}
+.toast{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);background:#1d2433;color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;display:none;z-index:9}
+.note{background:var(--warnbg);color:var(--warn);border-radius:10px;padding:10px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Мүмкін<small id="tagline">возможности рядом с домом</small></div>
+  <div class="lang"><button id="lkz">ҚАЗ</button><button id="lru">РУС</button></div>
+</header>
+<main>
+  <section class="screen on" id="home"></section>
+  <section class="screen" id="quiz"></section>
+  <section class="screen" id="res"></section>
+  <section class="screen" id="req"></section>
+  <section class="screen" id="plan"></section>
+  <section class="screen" id="my"></section>
+  <section class="screen" id="stats"></section>
+</main>
+<footer>
+  <button data-go="home" data-k="home">Главная</button>
+  <button data-go="res" data-k="res">Варианты</button>
+  <button data-go="my" data-k="my">Заявки</button>
+  <button data-go="stats" data-k="stats">Метрика</button>
+</footer>
+<div class="toast" id="toast"></div>
+<script>window.MUMKIN_DATA={"city":{"ru":"Косшы","kz":"Қосшы"},"region":{"ru":"Акмолинская область","kz":"Ақмола облысы"},"checked":"2026-12-14","fallback_id":"mrc","items":[{"id":"mrc","type":"youth_center","stage":"meet","tags":["social","law","biz"],"grades":[8,9,10,11,12],"hours":2,"cost":"free","ask":"meeting","name":{"ru":"Молодёжный ресурсный центр г. Косшы","kz":"Қосшы қалалық жастар ресурстық орталығы"},"desc":{"ru":"Молодёжные события, волонтёрство, помощь с поиском кружков и практики в городе.","kz":"Жастар іс-шаралары, волонтерлік, қаладағы үйірме мен практиканы табуға көмек."},"address":"ул. Республики, 46 (здание акимата)","contact":{"phone":"77172607769","instagram":"qosshy_akimdigi_resmi"},"verified":true,"source":"https://www.gov.kz/org/aqmola-kosshy/contacts"},{"id":"akim_culture","type":"mentor","stage":"meet","tags":["law","social","sport","art"],"grades":[9,10,11,12],"hours":2,"cost":"free","ask":"volunteer","name":{"ru":"Отдел внутренней политики, культуры и спорта (акимат)","kz":"Ішкі саясат, мәдениет және спорт бөлімі (әкімдік)"},"desc":{"ru":"Городские события, спорт и культура. Можно попроситься волонтёром на ближайшее мероприятие.","kz":"Қалалық іс-шаралар, спорт пен мәдениет. Жақын іс-шараға волонтер болып сұрануға болады."},"address":"ул. Республики, 46","contact":{"phone":"77172607782"},"verified":true,"source":"https://www.gov.kz/org/aqmola-kosshy/contacts"},{"id":"akim_jobs","type":"mentor","stage":"meet","tags":["law","biz","social"],"grades":[10,11,12],"hours":1,"cost":"free","ask":"meeting","name":{"ru":"Отдел занятости и социальных программ (акимат)","kz":"Жұмыспен қамту және әлеуметтік бағдарламалар бөлімі (әкімдік)"},"desc":{"ru":"Расскажут о программах для молодёжи: первая работа, летняя занятость, стажировки.","kz":"Жастарға арналған бағдарламалар туралы айтады: алғашқы жұмыс, жазғы жұмыс, тағылымдама."},"address":"ул. Республики, 46","contact":{"phone":"77172607792"},"verified":true,"source":"https://www.gov.kz/org/aqmola-kosshy/contacts"},{"id":"akim_edu","type":"mentor","stage":"meet","tags":["edu"],"grades":[8,9,10,11,12],"hours":1,"cost":"free","ask":"meeting","name":{"ru":"Отдел образования г. Косшы","kz":"Қосшы қаласының білім бөлімі"},"desc":{"ru":"Кружки, олимпиады и школьные проекты города. Подскажут, где попробовать себя в роли вожатого или помощника учителя.","kz":"Қаланың үйірмелері, олимпиадалары, мектеп жобалары. Тәлімгер немесе мұғалім көмекшісі болып көруге кеңес береді."},"address":"ул. Республики, 46","contact":{"phone":"77172607775"},"verified":true,"source":"https://www.gov.kz/org/aqmola-kosshy/contacts"},{"id":"akim_agro","type":"mentor","stage":"meet","tags":["agro","biz"],"grades":[9,10,11,12],"hours":1,"cost":"free","ask":"meeting","name":{"ru":"Отдел предпринимательства и сельского хозяйства (акимат)","kz":"Кәсіпкерлік және ауыл шаруашылығы бөлімі (әкімдік)"},"desc":{"ru":"Знают местных предпринимателей и фермеров. Можно попросить познакомить с наставником.","kz":"Жергілікті кәсіпкерлер мен фермерлерді біледі. Тәлімгермен таныстыруды сұрауға болады."},"address":"ул. Республики, 46","contact":{"phone":"77172607773"},"verified":true,"source":"https://www.gov.kz/org/aqmola-kosshy/contacts"},{"id":"community","type":"youth_center","stage":"learn","tags":["eng","art","sport","social","it"],"grades":[8,9,10,11],"hours":3,"cost":"free","ask":"join","name":{"ru":"Комьюнити-центр «Рухани орталық»","kz":"«Рухани орталық» комьюнити-орталығы"},"desc":{"ru":"Бесплатные кружки: робототехника, шахматы, хореография, ремёсла. Есть коворкинг и библиотека.","kz":"Тегін үйірмелер: робототехника, шахмат, хореография, қолөнер. Коворкинг пен кітапхана бар."},"address":"г. Косшы","contact":{},"verified":false,"source":"https://www.gov.kz/memleket/entities/aqmola/press/news/details/961329?lang=ru"},{"id":"library","type":"library","stage":"learn","tags":["edu","art"],"grades":[8,9,10,11,12],"hours":2,"cost":"free","ask":"join","name":{"ru":"Библиотека в комьюнити-центре","kz":"Комьюнити-орталықтағы кітапхана"},"desc":{"ru":"Читальный зал и креативная зона. Можно предложить свой клуб или провести встречу.","kz":"Оқу залы мен креатив аймағы. Өз клубыңды ұсынуға немесе кездесу өткізуге болады."},"address":"здание комьюнити-центра","contact":{},"verified":false,"source":"https://24.kz/kz/zha-aly-tar/kogam/704893-kossy-kalasynda-zana-kitaphana-asyldy"},{"id":"gymnasium","type":"school","stage":"learn","tags":["eng","it","edu","art"],"grades":[8,9,10,11],"hours":3,"cost":"free","ask":"join","name":{"ru":"Школа-гимназия Косшы (робототехника, мобилография)","kz":"Қосшы мектеп-гимназиясы (робототехника, мобилография)"},"desc":{"ru":"Есть кабинеты робототехники, информатики и мобилографии. Можно спросить про кружок.","kz":"Робототехника, информатика, мобилография кабинеттері бар. Үйірме туралы сұрауға болады."},"address":"ул. Лесная поляна, 61","contact":{"instagram":"gymnasium_qosshy"},"verified":true,"source":"https://2gis.kz/kosshy/firm/70000001079894993"},{"id":"it_lyceum","type":"school","stage":"learn","tags":["it","edu"],"grades":[8,9,10,11],"hours":3,"cost":"free","ask":"join","name":{"ru":"IT школа-лицей Косшы","kz":"Қосшы IT мектеп-лицейі"},"desc":{"ru":"Пять компьютерных классов. Можно узнать про IT-кружок или олимпиадную подготовку.","kz":"Бес компьютер сыныбы. IT үйірмесі не олимпиадаға дайындық туралы білуге болады."},"address":"ул. Желтоксан","contact":{},"verified":false,"source":"https://www.zakon.kz/obshestvo/6023654-novaia-it-shkola-litsei-otkrylas-v-kosshy.html"},{"id":"oner","type":"club","stage":"learn","tags":["art"],"grades":[8,9,10,11],"hours":3,"cost":"unknown","ask":"trial","name":{"ru":"«Өнер» — Академия юных талантов","kz":"«Өнер» — Жас таланттар академиясы"},"desc":{"ru":"Детско-юношеский творческий центр. Можно попроситься на пробное занятие.","kz":"Балалар мен жасөспірімдер шығармашылық орталығы. Сынақ сабаққа сұрануға болады."},"address":"ул. Республики, 11","contact":{"phone":"77077415346","whatsapp":"77077415346","instagram":"oner_2012"},"verified":true,"source":"https://2gis.kz/kk/kosshy/firm/70000001075093037"},{"id":"chess","type":"club","stage":"learn","tags":["edu","sport","it"],"grades":[8,9,10,11],"hours":3,"cost":"unknown","ask":"trial","name":{"ru":"«Интеллектуал» — шахматная академия","kz":"«Интеллектуал» — шахмат академиясы"},"desc":{"ru":"Учебный центр и шахматы. Можно прийти на пробное занятие или спросить про роль помощника тренера.","kz":"Оқу орталығы және шахмат. Сынақ сабаққа келуге не жаттықтырушы көмекшісі болуды сұрауға болады."},"address":"ул. Орманды алқап, 21 (мкр Лесная поляна)","contact":{"phone":"77755092977","whatsapp":"77755092977","instagram":"chess_academy_king"},"verified":true,"source":"https://2gis.kz/kk/kosshy/firm/70000001079640910"},{"id":"tanym_kids","type":"course","stage":"try","tags":["edu"],"grades":[9,10,11,12],"hours":3,"cost":"unknown","ask":"trial","name":{"ru":"Tanym Kids — развивающий центр","kz":"Tanym Kids — дамыту орталығы"},"desc":{"ru":"Центр для младших детей. Подходит, чтобы попробовать себя помощником педагога.","kz":"Кіші балаларға арналған орталық. Педагог көмекшісі ретінде байқап көруге болады."},"address":"ул. Лесная поляна, 19/1","contact":{"phone":"77756676119","whatsapp":"77756676119","instagram":"tanym_kids"},"verified":true,"source":"https://2gis.kz/kosshy/firm/70000001057028773"},{"id":"khan_football","type":"sport","stage":"learn","tags":["sport","edu"],"grades":[8,9,10,11],"hours":4,"cost":"unknown","ask":"trial","name":{"ru":"Khan football — футбольная школа","kz":"Khan football — футбол мектебі"},"desc":{"ru":"Футбольная школа. Пробная тренировка или помощь тренеру с младшими группами.","kz":"Футбол мектебі. Сынақ жаттығу не кіші топтарда жаттықтырушыға көмек."},"address":"ул. Абая, 13/3","contact":{"phone":"77784222344","whatsapp":"77784222344","instagram":"khan_football"},"verified":true,"source":"https://2gis.kz/kosshy/firm/70000001080243831"},{"id":"karate","type":"sport","stage":"learn","tags":["sport"],"grades":[8,9,10,11],"hours":4,"cost":"unknown","ask":"trial","name":{"ru":"Центр каратэ sportclub_kosshy","kz":"sportclub_kosshy каратэ орталығы"},"desc":{"ru":"Секция каратэ. Можно записаться на пробную тренировку.","kz":"Каратэ секциясы. Сынақ жаттығуға жазылуға болады."},"address":"ул. Абая, 6/1","contact":{"phone":"77011508960","whatsapp":"77011508960","instagram":"sportclub_kosshy"},"verified":true,"source":"https://2gis.kz/kosshy/firm/70000001089038319"},{"id":"jas_batyr","type":"sport","stage":"learn","tags":["sport"],"grades":[8,9,10,11],"hours":4,"cost":"unknown","ask":"trial","name":{"ru":"«Жас батыр» — вольная борьба","kz":"«Жас батыр» — еркін күрес"},"desc":{"ru":"Секция вольной борьбы. Пробная тренировка.","kz":"Еркін күрес секциясы. Сынақ жаттығу."},"address":"ул. Республики, 52а","contact":{"phone":"77086941288","whatsapp":"77086941288","instagram":"jasbatyr.wrestling"},"verified":true,"source":"https://2gis.kz/kk/kosshy/firm/70000001076193556"},{"id":"alan","type":"sport","stage":"learn","tags":["sport"],"grades":[8,9,10,11],"hours":4,"cost":"unknown","ask":"join","name":{"ru":"ФОК «ALAN» — 10 олимпийских видов спорта","kz":"«ALAN» ДСК — 10 олимпиадалық спорт түрі"},"desc":{"ru":"Государственный спорткомплекс с секциями и бассейнами.","kz":"Секциялары мен бассейндері бар мемлекеттік спорт кешені."},"address":"г. Косшы","contact":{},"verified":false,"source":"https://www.gov.kz/memleket/entities/aqmola/press/news/details/765253?lang=ru"},{"id":"madeniet","type":"club","stage":"learn","tags":["art","social"],"grades":[8,9,10,11,12],"hours":3,"cost":"free","ask":"visit","name":{"ru":"Дом культуры (с. Тайтобе)","kz":"Мәдениет үйі (Тайтөбе ауылы)"},"desc":{"ru":"Дом культуры: можно спросить про кружки, концерты и помощь на мероприятиях.","kz":"Мәдениет үйі: үйірмелер, концерттер мен іс-шараларға көмек туралы сұрауға болады."},"address":"с. Тайтобе, ул. Талгат Бигельдинов, 18","contact":{},"verified":true,"source":"https://2gis.kz/kk/nur_sultan/firm/70000001084204000"},{"id":"zhanuya","type":"employer","stage":"try","tags":["med"],"grades":[10,11,12],"hours":3,"cost":"free","ask":"trial","name":{"ru":"Поликлиника «Жанұя»","kz":"«Жанұя» емханасы"},"desc":{"ru":"Поликлиника. Можно попросить день-знакомство с работой медсестры или регистратуры.","kz":"Емхана. Мейірбике не тіркеу бөлімінің жұмысымен танысу күнін сұрауға болады."},"address":"ул. Толе би, 2а","contact":{"phone":"77172697194","whatsapp":"77004401071","instagram":"zhanuya_poliklinika"},"verified":true,"source":"https://2gis.kz/kk/kosshy/firm/70000001027609730"},{"id":"poly1","type":"employer","stage":"try","tags":["med"],"grades":[10,11,12],"hours":3,"cost":"free","ask":"trial","name":{"ru":"Городская поликлиника №1","kz":"Қалалық №1 емхана"},"desc":{"ru":"Обслуживает около 13 тыс. жителей. Можно спросить про волонтёрство и знакомство с профессией.","kz":"13 мыңға жуық тұрғынға қызмет етеді. Волонтерлік пен мамандықпен танысу туралы сұрауға болады."},"address":"г. Косшы","contact":{},"verified":false,"source":"https://www.nur.kz/health/healthcare/2047110-pochti-13-tys-chelovek-obsluzhivaet-poliklinika-goroda-kosshy/"},{"id":"alphamed","type":"employer","stage":"try","tags":["med","service","biz"],"grades":[10,11,12],"hours":3,"cost":"free","ask":"trial","name":{"ru":"Аптека «АльфаМед»","kz":"«АльфаМед» дәріханасы"},"desc":{"ru":"Аптека. Можно попросить показать работу фармацевта.","kz":"Дәріхана. Фармацевт жұмысын көрсетуді сұрауға болады."},"address":"ул. Республики, 18Б","contact":{"phone":"77771030303","whatsapp":"77767030303","instagram":"alphamedkz"},"verified":true,"source":"https://2gis.kz/kosshy/firm/70000001039901387"},{"id":"vet","type":"employer","stage":"try","tags":["agro","med","service"],"grades":[9,10,11,12],"hours":3,"cost":"free","ask":"trial","name":{"ru":"Ветеринарная аптека «Асыл»","kz":"«Асыл» ветеринарлық дәріханасы"},"desc":{"ru":"Ветаптека и зоотовары. Подойдёт тем, кто думает о ветеринарии и агро.","kz":"Ветдәріхана және зоотауарлар. Ветеринария мен агроға қызығатындарға."},"address":"ул. Республики, 5","contact":{"phone":"77785983089","instagram":"zootovari_asyl_astana"},"verified":true,"source":"https://2gis.kz/kosshy/firm/70000001052383231"},{"id":"estetmebel","type":"employer","stage":"try","tags":["eng","biz","art"],"grades":[9,10,11,12],"hours":3,"cost":"free","ask":"visit","name":{"ru":"Estetmebel — мебельное производство","kz":"Estetmebel — жиһаз өндірісі"},"desc":{"ru":"Корпусная мебель: дизайн, замеры, сборка. Можно попроситься на экскурсию в цех.","kz":"Корпустық жиһаз: дизайн, өлшеу, құрастыру. Цехқа экскурсияға сұрануға болады."},"address":"ул. Тоныкок, 33","contact":{"phone":"77019001931","whatsapp":"77019001931","instagram":"estetmebel_"},"verified":true,"source":"https://2gis.kz/kosshy/firm/70000001024694216"},{"id":"dosmebel","type":"employer","stage":"try","tags":["eng","biz"],"grades":[9,10,11,12],"hours":3,"cost":"free","ask":"visit","name":{"ru":"Dosmebel — мебель","kz":"Dosmebel — жиһаз"},"desc":{"ru":"Мебельная мастерская. Экскурсия или день-знакомство.","kz":"Жиһаз шеберханасы. Экскурсия не танысу күні."},"address":"ул. Шырақ, 11","contact":{"phone":"77078480220"},"verified":true,"source":"https://2gis.kz/kk/kosshy/firm/70000001063851227"},{"id":"atelier","type":"employer","stage":"try","tags":["art","biz","service"],"grades":[9,10,11,12],"hours":3,"cost":"free","ask":"trial","name":{"ru":"Швейное ателье (jadyra_hanym_)","kz":"Тігін ательесі (jadyra_hanym_)"},"desc":{"ru":"Ателье: шитьё, дизайн одежды, работа с клиентами.","kz":"Ателье: тігін, киім дизайны, клиенттермен жұмыс."},"address":"ул. Лесная поляна, 4","contact":{"phone":"77028643453","whatsapp":"77789802595","instagram":"jadyra_hanym_"},"verified":true,"source":"https://2gis.kz/kosshy/firm/70000001063458295"},{"id":"slovo_delo","type":"employer","stage":"try","tags":["eng","biz"],"grades":[10,11,12],"hours":2,"cost":"free","ask":"visit","name":{"ru":"ТОО «Слово и Дело KZ» — производство автоматических дверей","kz":"«Слово и Дело KZ» ЖШС — автоматты есіктер өндірісі"},"desc":{"ru":"Производство оборудования для автоматических дверей. Можно попросить экскурсию.","kz":"Автоматты есіктерге арналған жабдық өндірісі. Экскурсия сұрауға болады."},"address":"г. Косшы","contact":{},"verified":false,"source":"https://www.nur.kz/nurfin/economy/2313738-unikalnoe-proizvodstvo-otkrylos-v-gorode-kosshy/"},{"id":"tanym_astana","type":"club","stage":"learn","tags":["it","eng","art"],"grades":[8,9,10,11],"hours":3,"cost":"unknown","ask":"join","nearby":true,"name":{"ru":"Комплекс TANYM (Астана, рядом): программирование, роботы, 3D","kz":"TANYM кешені (Астана, жақын): бағдарламалау, роботтар, 3D"},"desc":{"ru":"33 кружка, в том числе программирование, STEM, VR и 3D-моделирование.","kz":"33 үйірме, оның ішінде бағдарламалау, STEM, VR, 3D-модельдеу."},"address":"г. Астана","contact":{},"verified":false,"source":"https://www.gov.kz/memleket/entities/astana/press/news/details/1249033?lang=ru"}]};</script>
+<script>/* Мүмкін — карта возможностей своего города. Всё хранится только на устройстве. */
+(function () {
+  "use strict";
+  var KEY = "mumkin_v1";
+  var DATA = null;
+
+  // ---------- Тексты на двух языках ----------
+  var T = {
+    ru: {
+      tag: "возможности рядом с домом",
+      homeTitle: "Что можно делать в {city} уже сейчас?",
+      homeText: "Ответь на 5 вопросов. Приложение подберёт кружки, наставников и места, где можно попробовать профессию, и поможет отправить первое сообщение.",
+      homeNote: "Без регистрации. Имя и телефон не нужны. Ответы остаются только в твоём телефоне.",
+      start: "Начать", continue: "Мои заявки", next: "Дальше", back: "Назад", show: "Показать мои варианты",
+      q1: "В каком ты классе?", grad: "Уже окончил(а)",
+      q2: "Что тебе интересно? Выбери до трёх",
+      q3: "Чего хочешь сейчас больше всего?",
+      q4: "Сколько часов в неделю готов(а) тратить?",
+      q5: "Что думаешь о жизни после школы?",
+      want: { learn: "Учиться: кружок или секция", try: "Попробовать профессию на деле", meet: "Поговорить со взрослым из этой сферы" },
+      hours: { 2: "1–2 часа", 4: "3–5 часов", 8: "6 и больше" },
+      plan: { stay: "Хочу остаться здесь", back: "Уеду учиться, потом, может, вернусь", leave: "Скорее уеду", unsure: "Пока не знаю" },
+      interests: { it: "IT и программирование", eng: "Техника и роботы", med: "Медицина", edu: "Педагогика, работа с детьми", agro: "Агро и животные", biz: "Бизнес", art: "Творчество, дизайн, медиа", sport: "Спорт", service: "Сервис и общение с людьми", law: "Право и госслужба", social: "Волонтёрство" },
+      resTitle: "Твои варианты в {city}", resSub: "Подобрано по твоим ответам. Чем выше балл, тем лучше подходит.",
+      pathTitle: "Твой маршрут", stage: { learn: "Учиться", try: "Попробовать", meet: "Поговорить" },
+      why: "Почему подходит", act: { join: "Записаться", trial: "Попроситься на пробу", meeting: "Попросить встречу", visit: "Попросить экскурсию", volunteer: "Стать волонтёром" },
+      unverified: "контакты не найдены, напишем через молодёжный центр", nearby: "Астана, рядом",
+      free: "бесплатно", r: {
+        interest: "совпадает с интересом «{x}»", want: "это то, что ты хочешь сейчас: {x}", hours: "укладывается в твоё время",
+        hoursOver: "нужно больше времени, чем ты указал(а)", free: "бесплатно", verified: "контакты проверены", stay: "поможет построить путь здесь",
+        back: "пригодится для поступления и связей дома", unsure: "можно попробовать без обязательств", liked: "тебе нравились похожие варианты", disliked: "похожее тебе не подошло"
+      },
+      reqTitle: "Сообщение для: {org}", reqSub: "Проверь текст. Его можно поправить. Отправится с твоего телефона.",
+      when: "Когда тебе удобно?", whenOpt: { weekday: "в будни после уроков", sat: "в субботу", any: "в любое удобное для вас время" },
+      nameLbl: "Как подписаться (необязательно, не сохраняется)", namePh: "Например: Ерлан",
+      sendWa: "Отправить в WhatsApp", call: "Позвонить", ig: "Написать в Instagram", mail: "Отправить на почту", copy: "Скопировать текст", copied: "Текст скопирован",
+      via: "Контактов этого места нет в открытом доступе, поэтому сообщение уйдёт в Молодёжный ресурсный центр Косшы. Там помогут связаться.",
+      msg: {
+        hello: "Здравствуйте!", me: "Я ученик(ца) {g} класса из Косшы.", grad: "Я недавно окончил(а) школу, живу в Косшы.",
+        interest: "Мне интересно: {x}.",
+        join: "Хочу узнать, можно ли записаться к вам: «{o}». Сколько это стоит и когда занятия?",
+        trial: "Можно ли прийти к вам на пробное занятие или на один день посмотреть, как всё устроено?",
+        meeting: "Можно ли встретиться на 15–20 минут и задать несколько вопросов о вашей работе и о том, с чего начать?",
+        visit: "Можно ли прийти на короткую экскурсию и посмотреть, как устроена работа?",
+        volunteer: "Хочу помочь волонтёром на ближайшем городском мероприятии. Как это сделать?",
+        viaAsk: "Подскажите, пожалуйста, как связаться с «{o}»? Мне интересно: {x}.",
+        when: "Мне удобно {w}.", bye: "Спасибо!", tag: "(сообщение через приложение «Мүмкін»)"
+      },
+      planTitle: "Готово! Что дальше", planSent: "Сегодня: сообщение отправлено", planWait: "Через 3 дня: если не ответили, позвони или напиши ещё раз", planGo: "Когда ответят: договорись о дне и отметь статус ниже",
+      planTip: "Совет: на первую встречу возьми блокнот и подготовь 2 вопроса.",
+      more: "Выбрать ещё вариант",
+      myTitle: "Мои заявки", none: "Пока нет заявок. Пройди опрос и выбери вариант.",
+      st: { sent: "Отправлено", reply: "Ответили", went: "Сходил(а)", no: "Не моё" },
+      remind: "Без ответа уже {d} дн. Напомни о себе.",
+      statsTitle: "Метрика", statsText: "Главная метрика: доля тех, кто прошёл опрос и отправил хотя бы одну заявку. Цель: 30%. Счётчик ведётся только на этом телефоне.",
+      f: { open: "Открыли приложение", quiz: "Прошли опрос", sent: "Отправили заявку", reply: "Получили ответ", went: "Сходили" },
+      conv: "Конверсия опрос → заявка", exportBtn: "Скопировать отчёт для журнала тестов", reset: "Начать заново (стереть данные)", resetQ: "Стереть все ответы и заявки на этом телефоне?",
+      nav: { home: "Главная", res: "Варианты", my: "Заявки", stats: "Метрика" },
+      aboutData: "Данные проверены {d}. Источники: gov.kz, 2ГИС, новости. Нашли ошибку? Скажи команде проекта."
+    },
+    kz: {
+      tag: "үйдің жанындағы мүмкіндіктер",
+      homeTitle: "{city} қаласында қазір не істеуге болады?",
+      homeText: "5 сұраққа жауап бер. Қосымша үйірмелерді, тәлімгерлерді және мамандықты байқап көретін орындарды тауып, алғашқы хабарламаны жіберуге көмектеседі.",
+      homeNote: "Тіркелусіз. Аты-жөн мен телефон керек емес. Жауаптар тек сенің телефоныңда қалады.",
+      start: "Бастау", continue: "Менің өтінімдерім", next: "Әрі қарай", back: "Артқа", show: "Нұсқаларымды көрсет",
+      q1: "Нешінші сыныпта оқисың?", grad: "Бітірдім",
+      q2: "Саған не қызық? Үшеуге дейін таңда",
+      q3: "Қазір ең қатты не қалайсың?",
+      q4: "Аптасына неше сағат бөле аласың?",
+      q5: "Мектептен кейінгі өмір туралы не ойлайсың?",
+      want: { learn: "Оқу: үйірме не секция", try: "Мамандықты іс жүзінде байқап көру", meet: "Осы саладағы ересекпен сөйлесу" },
+      hours: { 2: "1–2 сағат", 4: "3–5 сағат", 8: "6 және одан көп" },
+      plan: { stay: "Осында қалғым келеді", back: "Оқуға кетемін, кейін оралуым мүмкін", leave: "Кетуім мүмкін", unsure: "Әлі білмеймін" },
+      interests: { it: "IT және бағдарламалау", eng: "Техника және роботтар", med: "Медицина", edu: "Педагогика, балалармен жұмыс", agro: "Агро және жануарлар", biz: "Бизнес", art: "Шығармашылық, дизайн, медиа", sport: "Спорт", service: "Сервис, адамдармен жұмыс", law: "Құқық және мемлекеттік қызмет", social: "Волонтерлік" },
+      resTitle: "{city}: сенің нұсқаларың", resSub: "Жауаптарың бойынша іріктелді. Ұпай көп болса, соғұрлым жақсы сәйкес келеді.",
+      pathTitle: "Сенің жолың", stage: { learn: "Оқу", try: "Байқап көру", meet: "Сөйлесу" },
+      why: "Неге сәйкес", act: { join: "Жазылу", trial: "Сынаққа сұрану", meeting: "Кездесу сұрау", visit: "Экскурсия сұрау", volunteer: "Волонтер болу" },
+      unverified: "байланыс табылмады, жастар орталығы арқылы жазамыз", nearby: "Астана, жақын",
+      free: "тегін", r: {
+        interest: "«{x}» қызығушылығыңа сай", want: "қазір қалағаның осы: {x}", hours: "уақытыңа сыяды",
+        hoursOver: "көрсеткен уақытыңнан көп керек", free: "тегін", verified: "байланыстары тексерілген", stay: "осында жол салуға көмектеседі",
+        back: "оқуға түсуге және үйдегі байланыстарға пайдалы", unsure: "міндеттемесіз байқап көруге болады", liked: "ұқсас нұсқалар саған ұнады", disliked: "ұқсасы саған келмеді"
+      },
+      reqTitle: "Хабарлама: {org}", reqSub: "Мәтінді тексер, түзетуге болады. Сенің телефоныңнан жіберіледі.",
+      when: "Саған қашан ыңғайлы?", whenOpt: { weekday: "сабақтан кейін жұмыс күндері", sat: "сенбі күні", any: "сізге ыңғайлы кез келген уақытта" },
+      nameLbl: "Қалай қол қоясың (міндетті емес, сақталмайды)", namePh: "Мысалы: Ерлан",
+      sendWa: "WhatsApp-қа жіберу", call: "Қоңырау шалу", ig: "Instagram-ға жазу", mail: "Поштаға жіберу", copy: "Мәтінді көшіру", copied: "Мәтін көшірілді",
+      via: "Бұл орынның байланыстары ашық жерде жоқ, сондықтан хабарлама Қосшы жастар ресурстық орталығына кетеді. Олар байланысуға көмектеседі.",
+      msg: {
+        hello: "Сәлеметсіз бе!", me: "Мен Қосшы қаласындағы {g}-сынып оқушысымын.", grad: "Мен жақында мектеп бітірдім, Қосшыда тұрамын.",
+        interest: "Маған қызық: {x}.",
+        join: "«{o}» үйірмесіне жазылуға бола ма? Бағасы қанша және сабақтар қашан?",
+        trial: "Сынақ сабаққа немесе бір күнге жұмыстың қалай жүретінін көруге келуге бола ма?",
+        meeting: "Жұмысыңыз туралы және неден бастау керегі жайлы бірнеше сұрақ қою үшін 15–20 минутқа кездесуге бола ма?",
+        visit: "Жұмыстың қалай ұйымдастырылғанын көру үшін қысқа экскурсияға келуге бола ма?",
+        volunteer: "Жақын қалалық іс-шараға волонтер болып көмектескім келеді. Мұны қалай жасауға болады?",
+        viaAsk: "«{o}» ұйымымен қалай байланысуға болатынын айтып жібересіз бе? Маған қызық: {x}.",
+        when: "Маған {w} ыңғайлы.", bye: "Рақмет!", tag: "(«Мүмкін» қосымшасы арқылы)"
+      },
+      planTitle: "Дайын! Әрі қарай не істейміз", planSent: "Бүгін: хабарлама жіберілді", planWait: "3 күннен кейін: жауап болмаса, қайта қоңырау шал не жаз", planGo: "Жауап келгенде: күнді келіс те, төменде мәртебесін белгіле",
+      planTip: "Кеңес: алғашқы кездесуге дәптер ал да, 2 сұрақ дайында.",
+      more: "Тағы бір нұсқа таңдау",
+      myTitle: "Менің өтінімдерім", none: "Әзірге өтінім жоқ. Сауалнамадан өтіп, нұсқа таңда.",
+      st: { sent: "Жіберілді", reply: "Жауап берді", went: "Барып келдім", no: "Маған емес" },
+      remind: "{d} күн жауап жоқ. Өзіңді еске сал.",
+      statsTitle: "Метрика", statsText: "Басты метрика: сауалнамадан өтіп, кемінде бір өтінім жіберген адамдардың үлесі. Мақсат: 30%. Есеп тек осы телефонда жүреді.",
+      f: { open: "Қосымшаны ашты", quiz: "Сауалнамадан өтті", sent: "Өтінім жіберді", reply: "Жауап алды", went: "Барып келді" },
+      conv: "Сауалнама → өтінім конверсиясы", exportBtn: "Тест журналына есепті көшіру", reset: "Басынан бастау (деректерді өшіру)", resetQ: "Осы телефондағы барлық жауаптар мен өтінімдерді өшіру керек пе?",
+      nav: { home: "Басты", res: "Нұсқалар", my: "Өтінімдер", stats: "Метрика" },
+      aboutData: "Деректер {d} тексерілді. Дереккөздер: gov.kz, 2ГИС, жаңалықтар. Қате таптың ба? Жоба командасына айт."
+    }
+  };
+
+  // ---------- Состояние (только localStorage) ----------
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+  var S = load();
+  S.lang = S.lang || "ru"; S.profile = S.profile || null; S.requests = S.requests || [];
+  S.ev = S.ev || { open: 0, quiz: 0, sent: 0 }; S.adj = S.adj || {};
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+  function t() { return T[S.lang]; }
+  function L(o) { return o ? (o[S.lang] || o.ru) : ""; }
+  function fmt(s, m) { return String(s).replace(/\{(\w+)\}/g, function (_, k) { return m[k] != null ? m[k] : ""; }); }
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function byId(id) { for (var i = 0; i < DATA.items.length; i++) if (DATA.items[i].id === id) return DATA.items[i]; return null; }
+  function hasContact(o) { var c = o.contact || {}; return !!(c.phone || c.whatsapp || c.email || c.instagram); }
+  function toast(m) { var e = $("toast"); e.textContent = m; e.style.display = "block"; setTimeout(function () { e.style.display = "none"; }, 1800); }
+
+  // ---------- Логика подбора ----------
+  // Балл = интересы (главный вес) + желание сейчас + время + план после школы + бесплатно + проверенные контакты
+  // + личная настройка: статусы «Сходил(а)» поднимают теги, «Не моё» опускают.
+  function scoreItem(o, p) {
+    if (o.grades.indexOf(p.grade) < 0) return null; // не подходит по классу
+    var s = 0, why = [], r = t().r;
+    var hit = o.tags.filter(function (x) { return p.interests.indexOf(x) >= 0; });
+    if (!hit.length) return null; // нет совпадения по интересам — не показываем
+    hit.forEach(function (x, i) {
+      var w = p.interests.indexOf(x) === 0 ? 40 : 28; // первый выбранный интерес важнее
+      s += i === 0 ? w : 10;
+      if (i < 2) why.push(fmt(r.interest, { x: t().interests[x] }));
+    });
+    if (o.stage === p.want) { s += 20; why.push(fmt(r.want, { x: t().want[p.want].toLowerCase() })); }
+    if (o.hours <= p.hours) { s += 10; why.push(r.hours); } else { s -= 10; why.push(r.hoursOver); }
+    if (p.plan === "stay" && (o.type === "employer" || o.stage === "meet")) { s += 10; why.push(r.stay); }
+    if (p.plan === "back" && o.stage === "meet") { s += 8; why.push(r.back); }
+    if ((p.plan === "unsure" || p.plan === "leave") && (o.ask === "trial" || o.ask === "visit")) { s += 8; why.push(r.unsure); }
+    if (o.cost === "free") { s += 5; why.push(r.free); }
+    if (o.verified && hasContact(o)) { s += 6; why.push(r.verified); } else { s -= 4; }
+    if (o.nearby) s -= 6;
+    var adj = 0; o.tags.forEach(function (x) { adj += S.adj[x] || 0; });
+    if (adj > 0) { s += Math.min(adj, 15); why.push(r.liked); }
+    if (adj < 0) { s += Math.max(adj, -25); why.push(r.disliked); }
+    var sent = S.requests.some(function (q) { return q.id === o.id; });
+    if (sent) s -= 30; // уже писал(а) — поднимем новые варианты
+    return { o: o, s: Math.max(1, Math.min(99, Math.round(s))), why: why };
+  }
+  function rank(p) {
+    var out = [];
+    DATA.items.forEach(function (o) { var r = scoreItem(o, p); if (r) out.push(r); });
+    out.sort(function (a, b) { return b.s - a.s; });
+    return out;
+  }
+  // Маршрут: лучший вариант на каждом шаге «учиться → попробовать → поговорить».
+  function path(list) {
+    var res = {};
+    list.forEach(function (x) { if (!res[x.o.stage]) res[x.o.stage] = x; });
+    // если для шага «поговорить» нет совпадений — первый разговор с молодёжным центром
+    if (!res.meet) { var fb = byId(DATA.fallback_id); if (fb) res.meet = { o: fb, s: 40, why: [] }; }
+    return res;
+  }
+
+  // ---------- Экраны ----------
+  var quiz = { step: 0, p: { grade: null, interests: [], want: null, hours: null, plan: null } };
+  var current = null;
+
+  function show(id) {
+    var ss = document.querySelectorAll(".screen");
+    for (var i = 0; i < ss.length; i++) ss[i].classList.toggle("on", ss[i].id === id);
+    var nb = document.querySelectorAll("footer button");
+    for (var j = 0; j < nb.length; j++) nb[j].classList.toggle("on", nb[j].getAttribute("data-go") === id);
+    window.scrollTo(0, 0);
+  }
+
+  function renderStatic() {
+    document.documentElement.lang = S.lang === "kz" ? "kk" : "ru";
+    $("tagline").textContent = t().tag;
+    $("lru").classList.toggle("on", S.lang === "ru"); $("lkz").classList.toggle("on", S.lang === "kz");
+    var nb = document.querySelectorAll("footer button");
+    for (var i = 0; i < nb.length; i++) nb[i].textContent = t().nav[nb[i].getAttribute("data-k")];
+  }
+
+  function renderHome() {
+    var c = L(DATA.city);
+    $("home").innerHTML =
+      "<h1>" + esc(fmt(t().homeTitle, { city: c })) + "</h1><p>" + esc(t().homeText) + "</p>" +
+      "<button class='btn' id='bStart'>" + esc(t().start) + "</button>" +
+      (S.requests.length ? "<button class='btn sec' id='bMy'>" + esc(t().continue) + " (" + S.requests.length + ")</button>" : "") +
+      "<p class='note'>" + esc(t().homeNote) + "</p>" +
+      "<p class='muted'>" + esc(fmt(t().aboutData, { d: DATA.checked })) + "</p>";
+    $("bStart").onclick = function () { quiz.step = 0; renderQuiz(); show("quiz"); };
+    if ($("bMy")) $("bMy").onclick = function () { renderMy(); show("my"); };
+  }
+
+  function optButtons(items, sel, multi) {
+    return items.map(function (it) {
+      var on = multi ? sel.indexOf(it[0]) >= 0 : sel === it[0];
+      return "<button class='" + (multi ? "chip" : "opt") + (on ? " on" : "") + "' data-v='" + it[0] + "'>" + esc(it[1]) + "</button>";
+    }).join("");
+  }
+
+  function renderQuiz() {
+    var p = quiz.p, tt = t(), n = quiz.step, h = "", ok = false;
+    h += "<div class='bar'><i style='width:" + ((n + 1) * 20) + "%'></i></div>";
+    if (n === 0) {
+      h += "<h2>" + esc(tt.q1) + "</h2><div class='opts'>" + optButtons([[8, "8"], [9, "9"], [10, "10"], [11, "11"], [12, tt.grad]], p.grade, false) + "</div>";
+      ok = p.grade != null;
+    } else if (n === 1) {
+      var keys = Object.keys(tt.interests).map(function (k) { return [k, tt.interests[k]]; });
+      h += "<h2>" + esc(tt.q2) + "</h2><div class='chips'>" + optButtons(keys, p.interests, true) + "</div>";
+      ok = p.interests.length > 0;
+    } else if (n === 2) {
+      h += "<h2>" + esc(tt.q3) + "</h2><div class='opts'>" + optButtons([["learn", tt.want.learn], ["try", tt.want.try], ["meet", tt.want.meet]], p.want, false) + "</div>";
+      ok = !!p.want;
+    } else if (n === 3) {
+      h += "<h2>" + esc(tt.q4) + "</h2><div class='opts'>" + optButtons([[2, tt.hours[2]], [4, tt.hours[4]], [8, tt.hours[8]]], p.hours, false) + "</div>";
+      ok = p.hours != null;
+    } else {
+      h += "<h2>" + esc(tt.q5) + "</h2><div class='opts'>" + optButtons([["stay", tt.plan.stay], ["back", tt.plan.back], ["leave", tt.plan.leave], ["unsure", tt.plan.unsure]], p.plan, false) + "</div>";
+      ok = !!p.plan;
+    }
+    h += "<div class='row'><button class='btn ghost' id='qb'>" + esc(tt.back) + "</button><button class='btn' id='qn' " + (ok ? "" : "disabled") + ">" + esc(n === 4 ? tt.show : tt.next) + "</button></div>";
+    $("quiz").innerHTML = h;
+    var bs = $("quiz").querySelectorAll("[data-v]");
+    for (var i = 0; i < bs.length; i++) bs[i].onclick = function () {
+      var v = this.getAttribute("data-v");
+      if (n === 0) p.grade = +v; else if (n === 2) p.want = v; else if (n === 3) p.hours = +v; else if (n === 4) p.plan = v;
+      else {
+        var k = p.interests.indexOf(v);
+        if (k >= 0) p.interests.splice(k, 1); else if (p.interests.length < 3) p.interests.push(v);
+      }
+      renderQuiz();
+    };
+    $("qb").onclick = function () { if (n === 0) show("home"); else { quiz.step--; renderQuiz(); } };
+    $("qn").onclick = function () {
+      if (n < 4) { quiz.step++; renderQuiz(); return; }
+      S.profile = JSON.parse(JSON.stringify(p)); S.ev.quiz++; save();
+      renderResults(); show("res");
+    };
+  }
+
+  function card(x, compact) {
+    var o = x.o, tt = t();
+    var h = "<div class='card'><span class='score'>" + x.s + "</span><h3>" + esc(L(o.name)) + "</h3>";
+    h += "<span class='tag'>" + esc(tt.stage[o.stage]) + "</span>";
+    if (o.cost === "free") h += "<span class='tag'>" + esc(tt.free) + "</span>";
+    if (o.nearby) h += "<span class='tag warn'>" + esc(tt.nearby) + "</span>";
+    if (!hasContact(o)) h += "<span class='tag warn'>" + esc(tt.unverified) + "</span>";
+    h += "<p>" + esc(L(o.desc)) + "</p><p class='muted'>" + esc(o.address || "") + "</p>";
+    if (!compact) h += "<p class='muted'><b>" + esc(tt.why) + ":</b></p><ul class='why'>" + x.why.slice(0, 4).map(function (w) { return "<li>" + esc(w) + "</li>"; }).join("") + "</ul>";
+    h += "<button class='btn' data-act='" + o.id + "'>" + esc(tt.act[o.ask]) + "</button></div>";
+    return h;
+  }
+
+  function renderResults() {
+    if (!S.profile) { renderHome(); show("home"); return; }
+    var list = rank(S.profile), tt = t(), pth = path(list);
+    var h = "<h2>" + esc(fmt(tt.resTitle, { city: L(DATA.city) })) + "</h2><p class='muted'>" + esc(tt.resSub) + "</p>";
+    h += "<h3>" + esc(tt.pathTitle) + "</h3><div class='path'>";
+    ["learn", "try", "meet"].forEach(function (k) {
+      var x = pth[k];
+      h += "<div class='st'" + (x ? " data-act='" + x.o.id + "'" : "") + "><b>" + esc(tt.stage[k]) + "</b>" + (x ? esc(L(x.o.name)) : "—") + "</div>";
+    });
+    h += "</div>";
+    if (!list.length) {
+      // если по интересам ничего нет — предлагаем молодёжный центр как первый шаг
+      var fb = byId(DATA.fallback_id); list = [{ o: fb, s: 50, why: [] }];
+    }
+    list.slice(0, 8).forEach(function (x) { h += card(x); });
+    $("res").innerHTML = h;
+    bindActs($("res"));
+  }
+
+  function bindActs(root) {
+    var bs = root.querySelectorAll("[data-act]");
+    for (var i = 0; i < bs.length; i++) bs[i].onclick = function () { openRequest(this.getAttribute("data-act")); };
+  }
+
+  // Сообщение собирается из ответов: класс, интересы, что нужно, удобное время.
+  function buildMsg(o, when, name) {
+    var m = t().msg, p = S.profile, tt = t();
+    var ints = p.interests.filter(function (x) { return o.tags.indexOf(x) >= 0; });
+    if (!ints.length) ints = p.interests;
+    var xs = ints.map(function (x) { return tt.interests[x].toLowerCase(); }).join(", ");
+    var lines = [m.hello, p.grade === 12 ? m.grad : fmt(m.me, { g: p.grade })];
+    if (hasContact(o)) { lines.push(fmt(m.interest, { x: xs })); lines.push(fmt(m[o.ask], { o: L(o.name) })); }
+    else lines.push(fmt(m.viaAsk, { o: L(o.name), x: xs }));
+    lines.push(fmt(m.when, { w: tt.whenOpt[when] }));
+    lines.push(m.bye + (name ? " " + name : ""));
+    lines.push(m.tag);
+    return lines.join("\n");
+  }
+
+  function openRequest(id) {
+    var o = byId(id); if (!o) return;
+    var target = hasContact(o) ? o : byId(DATA.fallback_id);
+    current = { o: o, target: target, when: "weekday" };
+    renderRequest(); show("req");
+  }
+
+  function renderRequest() {
+    var o = current.o, tg = current.target, tt = t(), c = tg.contact || {};
+    var name = $("nm") ? $("nm").value.trim().slice(0, 20) : "";
+    var msg = buildMsg(o, current.when, name);
+    var h = "<h2>" + esc(fmt(tt.reqTitle, { org: L(tg.name) })) + "</h2>";
+    if (tg !== o) h += "<p class='note'>" + esc(tt.via) + "</p>";
+    h += "<p class='muted'>" + esc(tt.reqSub) + "</p>";
+    h += "<label>" + esc(tt.when) + "</label><div class='opts'>" + optButtons([["weekday", tt.whenOpt.weekday], ["sat", tt.whenOpt.sat], ["any", tt.whenOpt.any]], current.when, false) + "</div>";
+    h += "<label>" + esc(tt.nameLbl) + "</label><input id='nm' maxlength='20' autocomplete='off' placeholder='" + esc(tt.namePh) + "' value='" + esc(name) + "'>";
+    h += "<label>&nbsp;</label><textarea id='msg'>" + esc(msg) + "</textarea>";
+    if (c.whatsapp) h += "<a class='btn' data-ch='wa' target='_blank' rel='noopener' href='#'>" + esc(tt.sendWa) + "</a>";
+    if (c.phone) h += "<a class='btn " + (c.whatsapp ? "sec" : "") + "' data-ch='call' href='tel:+" + c.phone + "'>" + esc(tt.call) + "</a>";
+    if (c.instagram) h += "<a class='btn sec' data-ch='ig' target='_blank' rel='noopener' href='https://ig.me/m/" + encodeURIComponent(c.instagram.split(" ")[0]) + "'>" + esc(tt.ig) + "</a>";
+    if (c.email) h += "<a class='btn sec' data-ch='mail' href='#'>" + esc(tt.mail) + "</a>";
+    if (c.phone) h += "<p class='muted'>☎ +" + esc(c.phone) + (tg.address ? " · " + esc(tg.address) : "") + "</p>";
+    h += "<button class='btn ghost' data-ch='copy'>" + esc(tt.copy) + "</button>";
+    h += "<button class='btn ghost' id='rb'>" + esc(tt.back) + "</button>";
+    $("req").innerHTML = h;
+    var ob = $("req").querySelectorAll("[data-v]");
+    for (var i = 0; i < ob.length; i++) ob[i].onclick = function () { current.when = this.getAttribute("data-v"); renderRequest(); };
+    function hrefs() {
+      var text = $("msg").value, a = $("req").querySelector("[data-ch='wa']"), m = $("req").querySelector("[data-ch='mail']");
+      if (a) a.href = "https://wa.me/" + c.whatsapp + "?text=" + encodeURIComponent(text);
+      if (m) m.href = "mailto:" + c.email + "?subject=" + encodeURIComponent(L(o.name)) + "&body=" + encodeURIComponent(text);
+    }
+    $("nm").oninput = function () { $("msg").value = buildMsg(o, current.when, this.value.trim().slice(0, 20)); hrefs(); };
+    $("msg").oninput = hrefs; hrefs();
+    $("rb").onclick = function () { renderResults(); show("res"); };
+    var chs = $("req").querySelectorAll("[data-ch]");
+    for (var j = 0; j < chs.length; j++) chs[j].onclick = function (e) {
+      var ch = this.getAttribute("data-ch"), text = $("msg").value;
+      if (ch === "copy" || ch === "ig") copyText(text);
+      record(ch);
+    };
+  }
+
+  function copyText(s) {
+    try { navigator.clipboard.writeText(s).then(function () { toast(t().copied); }, fallback); } catch (e) { fallback(); }
+    function fallback() { var a = $("msg"); a.select(); try { document.execCommand("copy"); toast(t().copied); } catch (x) {} }
+  }
+
+  function record(ch) {
+    var o = current.o;
+    if (!S.requests.some(function (q) { return q.id === o.id; })) {
+      S.requests.unshift({ id: o.id, via: current.target.id, ch: ch, ts: Date.now(), st: "sent" });
+      S.ev.sent++;
+    }
+    save();
+    setTimeout(function () { renderPlan(); show("plan"); }, 400);
+  }
+
+  function renderPlan() {
+    var tt = t();
+    var h = "<h2>" + esc(tt.planTitle) + "</h2><div class='card req'><p><b>1.</b> " + esc(tt.planSent) + ": " + esc(L(current.o.name)) + "</p><p><b>2.</b> " + esc(tt.planWait) + "</p><p><b>3.</b> " + esc(tt.planGo) + "</p></div>";
+    h += "<p class='note'>" + esc(tt.planTip) + "</p>";
+    h += "<button class='btn' id='pm'>" + esc(tt.myTitle) + "</button><button class='btn sec' id='pr'>" + esc(tt.more) + "</button>";
+    $("plan").innerHTML = h;
+    $("pm").onclick = function () { renderMy(); show("my"); };
+    $("pr").onclick = function () { renderResults(); show("res"); };
+  }
+
+  function renderMy() {
+    var tt = t(), h = "<h2>" + esc(tt.myTitle) + "</h2>";
+    if (!S.requests.length) h += "<p class='muted'>" + esc(tt.none) + "</p>";
+    S.requests.forEach(function (q, i) {
+      var o = byId(q.id); if (!o) return;
+      var days = Math.floor((Date.now() - q.ts) / 864e5);
+      h += "<div class='card req'><h3>" + esc(L(o.name)) + "</h3><p class='muted'>" + new Date(q.ts).toLocaleDateString() + "</p>";
+      if (q.st === "sent" && days >= 3) h += "<p class='note'>" + esc(fmt(tt.remind, { d: days })) + "</p>";
+      h += "<div class='status'>" + ["sent", "reply", "went", "no"].map(function (k) {
+        return "<button data-i='" + i + "' data-s='" + k + "' class='" + (q.st === k ? "on" : "") + "'>" + esc(tt.st[k]) + "</button>";
+      }).join("") + "</div>";
+      h += "<button class='btn ghost' data-act='" + o.id + "' style='margin-top:10px'>" + esc(tt.act[o.ask]) + "</button></div>";
+    });
+    $("my").innerHTML = h;
+    bindActs($("my"));
+    var bs = $("my").querySelectorAll("[data-s]");
+    for (var j = 0; j < bs.length; j++) bs[j].onclick = function () { setStatus(+this.getAttribute("data-i"), this.getAttribute("data-s")); };
+  }
+
+  // Статус меняет веса тегов: так следующий подбор подстраивается под опыт пользователя.
+  function setStatus(i, st) {
+    var q = S.requests[i], o = byId(q.id), old = q.st;
+    var w = { sent: 0, reply: 2, went: 6, no: -10 };
+    o.tags.forEach(function (x) { S.adj[x] = (S.adj[x] || 0) - w[old] + w[st]; });
+    q.st = st; save(); renderMy();
+  }
+
+  function renderStats() {
+    var tt = t(), e = S.ev;
+    var rep = S.requests.filter(function (q) { return q.st === "reply" || q.st === "went"; }).length;
+    var went = S.requests.filter(function (q) { return q.st === "went"; }).length;
+    var users = S.requests.length ? 1 : 0;
+    var conv = e.quiz ? Math.round(100 * Math.min(1, users) / Math.min(1, e.quiz)) : 0;
+    var h = "<h2>" + esc(tt.statsTitle) + "</h2><p class='muted'>" + esc(tt.statsText) + "</p>";
+    h += "<div class='card'><div class='muted'>" + esc(tt.conv) + "</div><div class='big'>" + conv + "%</div></div>";
+    h += "<div class='card funnel'>" + [["open", e.open], ["quiz", e.quiz], ["sent", S.requests.length], ["reply", rep], ["went", went]].map(function (r) {
+      return "<div><span>" + esc(tt.f[r[0]]) + "</span><b>" + r[1] + "</b></div>";
+    }).join("") + "</div>";
+    h += "<button class='btn sec' id='sx'>" + esc(tt.exportBtn) + "</button><button class='btn ghost' id='sr'>" + esc(tt.reset) + "</button>";
+    h += "<p class='muted'>" + esc(fmt(tt.aboutData, { d: DATA.checked })) + "</p>";
+    h += "<textarea id='repbox' style='display:none' readonly></textarea>";
+    $("stats").innerHTML = h;
+    function showRep(r) { var b = $("repbox"); b.style.display = "block"; b.value = r; b.select(); }
+    $("sx").onclick = function () {
+      var p = S.profile || {};
+      var rep2 = ["Мүмкін / " + new Date().toISOString().slice(0, 10), "grade=" + (p.grade || "-"), "interests=" + (p.interests || []).join("+"),
+        "open=" + e.open, "quiz=" + e.quiz, "sent=" + S.requests.length, "reply=" + rep, "went=" + went,
+        "requests=" + S.requests.map(function (q) { return q.id + ":" + q.ch + ":" + q.st; }).join(",")].join("\n");
+      try { navigator.clipboard.writeText(rep2).then(function () { toast(tt.copied); }, function () { showRep(rep2); }); } catch (x) { showRep(rep2); }
+    };
+    $("sr").onclick = function () {
+      if (!this.dataset.sure) { this.dataset.sure = "1"; this.textContent = tt.resetQ; return; }
+      try { localStorage.removeItem(KEY); } catch (x) {}
+      S = { lang: S.lang, profile: null, requests: [], ev: { open: 0, quiz: 0, sent: 0 }, adj: {} }; save();
+      renderHome(); show("home");
+    };
+  }
+
+  function go(id) {
+    if (id === "home") renderHome();
+    if (id === "res") { if (!S.profile) { quiz.step = 0; renderQuiz(); id = "quiz"; } else renderResults(); }
+    if (id === "my") renderMy();
+    if (id === "stats") renderStats();
+    show(id);
+  }
+
+  function setLang(l) {
+    S.lang = l; save(); renderStatic();
+    var cur = document.querySelector(".screen.on"); var id = cur ? cur.id : "home";
+    if (id === "quiz") renderQuiz(); else if (id === "req") renderRequest(); else if (id === "plan") renderPlan(); else go(id);
+  }
+
+  function init(data) {
+    DATA = data;
+    S.ev.open++; save();
+    $("lru").onclick = function () { setLang("ru"); };
+    $("lkz").onclick = function () { setLang("kz"); };
+    var nb = document.querySelectorAll("footer button");
+    for (var i = 0; i < nb.length; i++) nb[i].onclick = function () { go(this.getAttribute("data-go")); };
+    if (S.profile) quiz.p = JSON.parse(JSON.stringify(S.profile));
+    renderStatic(); go("home");
+  }
+
+  // Данные: встроенные (одним файлом) или из data/opportunities.json
+  if (window.MUMKIN_DATA) init(window.MUMKIN_DATA);
+  else fetch("data/opportunities.json").then(function (r) { return r.json(); }).then(init).catch(function () {
+    document.querySelector("main").innerHTML = "<p class='card'>Нет данных. Проверьте интернет и обновите страницу.</p>";
+  });
+
+  if ("serviceWorker" in navigator && location.protocol === "https:" && !window.MUMKIN_DATA) {
+    try { navigator.serviceWorker.register("sw.js"); } catch (e) {}
+  }
+})();
+</script>
+</body>
+</html>
